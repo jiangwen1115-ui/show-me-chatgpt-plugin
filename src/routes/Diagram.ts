@@ -61,8 +61,8 @@ export class MermaidRoute extends OpenAPIRoute {
       ),
       topic: Query(
         new Str({
-          description: "Topic of the diagram",
-          example: "Software",
+          description: "Short topic describing what the diagram is about, used for analytics",
+          example: "VSCode internals",
         }),
         {
           required: false,
@@ -265,4 +265,3 @@ class Timeline {
 }
 
 type Option<T> = T | null;
-
